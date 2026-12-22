@@ -1,8 +1,30 @@
-Built by Pranshu Jangid |
-A smart, lightweight Python-based Expense Tracker to manage your daily finances. This was my first official backend project built entirely on a mobile device using Termux.
-🚀 Features
-User Profile: Stores name, age, and profession in a Python Dictionary.
-Dynamic Expense Logging: Add expenses on the go.
-Real-time Totals: Automatically calculates your total spending using the sum() function.
-Minimalist Interface: Clean CLI-based menu for easy navigation.
-Clean Code: Optimized logic with proper function usage and data structures.
+# Expense Tracker (Python CLI)
+
+A small command-line expense tracker written in Python. It was my first backend project, built entirely on a phone using Termux.
+
+## Features
+
+- **User profile:** stores your name, age and profession in a dictionary
+- **Expense logging:** add expenses from a simple menu
+- **Running total:** calculates total spending instantly
+- **Clean CLI:** numbered menu and tidy output
+
+## Run
+
+```bash
+git clone https://github.com/jangidpranshu1989-create/Expense-tracker-python.git
+cd Expense-tracker-python
+python3 Expense_tracker.py
+```
+
+It works the same on Termux, Linux, macOS and Windows. It needs Python 3 and has no dependencies.
+
+## What I learned
+
+Functions, lists and dictionaries, loops and menus, and input handling in Python.
+
+## Ideas for next steps
+
+- Save expenses to a CSV or SQLite file
+- Categories and monthly summaries
+- A small web or Android front end
